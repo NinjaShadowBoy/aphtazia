@@ -4,7 +4,6 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:#fff;color:var(--encre);font:17px/1.65 Mulish,system-ui,sans-serif;overflow-x:clip}
-.s-pop,.s-affiche{display:none!important}
 h1,h2,h3,.logo{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
 h1{font-size:clamp(2.35rem,4.9vw,4rem)}
 h2{font-size:clamp(1.9rem,3.6vw,2.9rem)}

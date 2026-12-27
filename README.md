@@ -5,7 +5,7 @@ Site statique, sans étape de construction : GitHub Pages publie la branche `mai
 
 - `index.html` : version française ; `en/index.html` : version anglaise. Toute modification de texte se fait dans les deux.
 - `config.js` : WhatsApp, téléphone, réseaux sociaux. Ce qui reste vide n'apparaît pas sur le site.
-- `styles/` : les trois styles au choix du visiteur (`jardin`, `affiche`, `pop`).
+- `styles/jardin.css` : la mise en page. Deux autres styles, `pop` et `affiche`, restent dans l'historique (commit `fe77b2f`).
 - `images/SOURCES.txt` : origine des photos.
 
 Après une modification de `config.js`, d'un fichier `.js` ou `.css`, augmentez le numéro `?v=` dans les deux pages, sinon les navigateurs gardent l'ancienne version.
