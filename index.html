@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aphtazia, forme et bien-être</title>
+<meta name="description" content="Aphtazia : compléments alimentaires, produits minceur, cosmétiques, petit matériel de sport, gadgets beauté et cuisine et bien plus encore, avec conseil et suivi selon vos objectifs.">
+<meta property="og:title" content="Aphtazia, forme et bien-être">
+<meta property="og:description" content="Compléments alimentaires, minceur, cosmétiques, petit matériel de sport, gadgets beauté et cuisine, et bien plus encore.">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://aphtazia.alexabena.space/">
+<meta property="og:image" content="https://aphtazia.alexabena.space/images/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#6fd394">
+<link rel="canonical" href="https://aphtazia.alexabena.space/">
+<link rel="alternate" hreflang="fr" href="https://aphtazia.alexabena.space/">
+<link rel="alternate" hreflang="en" href="https://aphtazia.alexabena.space/en/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles/pop.css?v=7" data-style="pop" media="all">
+<link rel="stylesheet" href="styles/affiche.css?v=7" data-style="affiche" media="not all">
+<link rel="stylesheet" href="styles/jardin.css?v=7" data-style="jardin" media="not all">
+<link rel="stylesheet" href="styles/choix.css?v=7">
+<script>
+{ // Applique le style demandé (?style=…) ou le dernier choisi, avant l'affichage.
+  let s = new URLSearchParams(location.search).get('style');
+  try { s = s || localStorage.getItem('style'); } catch {}
+  if (['affiche', 'jardin'].includes(s))
+    for (const l of document.querySelectorAll('link[data-style]')) l.media = l.dataset.style === s ? 'all' : 'not all';
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#rayons">Aller au contenu</a>
+
+<!-- Dessins réutilisés dans la page. Chaque objet est posé sur y=0. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="gelule">
+      <rect x="-32" y="-14" width="64" height="28" rx="14" fill="#fff"/>
+      <path d="M0-14h18a14 14 0 0 1 0 28H0z" fill="#34b870"/>
+      <path d="M-20 6h38" stroke="#2a3130" stroke-opacity=".16" stroke-width="8" stroke-linecap="round"/>
+      <path d="M-18-7h32" stroke="#fff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <g id="pot">
+      <rect x="-84" y="-194" width="168" height="194" rx="24" fill="#0b7a43"/>
+      <rect x="-84" y="-150" width="168" height="104" fill="#fff"/>
+      <text x="-6" y="-104" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="800" font-size="31" fill="#2a3130">Aphtazia</text>
+      <use href="#gelule" transform="translate(-6 -74) scale(.62)"/>
+      <path d="M44-194h16a24 24 0 0 1 24 24v146a24 24 0 0 1-24 24H44z" fill="#2a3130" opacity=".2"/>
+      <rect x="-74" y="-180" width="8" height="160" rx="4" fill="#fff" opacity=".45"/>
+      <rect x="-72" y="-244" width="144" height="54" rx="12" fill="#2a3130"/>
+      <path d="M-52-234v34M-34-234v34M-16-234v34M2-234v34M20-234v34M38-234v34M56-234v34" stroke="#76807d" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <g id="kettlebell">
+      <path d="M-42-104C-72-206 72-206 42-104" fill="none" stroke="#2a3130" stroke-width="25"/>
+      <path d="M-44-128c-8-48 22-62 44-62" fill="none" stroke="#76807d" stroke-width="6" stroke-linecap="round"/>
+      <path d="M-42 0C-104-34-88-136 0-136S104-34 42 0z" fill="#2a3130"/>
+      <path d="M42 0C96-30 92-112 34-131 70-88 56-24 4 0z" fill="#141918" opacity=".6"/>
+      <circle cx="-4" cy="-66" r="35" fill="#34b870"/>
+      <text x="-4" y="-56" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="800" font-size="28" fill="#2a3130">8 kg</text>
+    </g>
+
+    <g id="haltere">
+      <rect x="-66" y="-62" width="132" height="20" rx="4" fill="#fff"/><path d="M-66-50H66v8H-66z" fill="#2a3130" opacity=".25"/>
+      <g fill="#0b7a43"><rect x="-98" y="-104" width="38" height="104" rx="12"/><rect x="60" y="-104" width="38" height="104" rx="12"/></g>
+      <g fill="#075a30"><rect x="-124" y="-84" width="28" height="64" rx="10"/><rect x="96" y="-84" width="28" height="64" rx="10"/><path d="M-98-30h38v18a12 12 0 0 1-12 12h-14a12 12 0 0 1-12-12zM60-30h38v18A12 12 0 0 1 86 0H72a12 12 0 0 1-12-12z"/></g>
+      <path d="M-88-90v44M70-90v44" stroke="#a8e6be" stroke-width="6" stroke-linecap="round"/>
+    </g>
+
+    <g id="metre">
+      <rect x="20" y="-16" width="46" height="150" fill="#fff"/>
+      <path d="M20 8h24M20 26h15M20 44h24M20 62h15M20 80h24M20 98h15M20 116h24" stroke="#2a3130" stroke-width="4"/>
+      <rect x="20" y="124" width="46" height="13" rx="3" fill="#34b870"/>
+      <circle cy="-60" r="60" fill="#fff"/>
+      <path d="M32-111A60 60 0 0 1-30-8 72 72 0 0 0 32-111z" fill="#2a3130" opacity=".14"/>
+      <path d="M0-104a44 44 0 1 0 44 44" fill="none" stroke="#2a3130" stroke-width="5" stroke-linecap="round"/>
+      <path d="M0-88a28 28 0 1 0 28 28" fill="none" stroke="#2a3130" stroke-width="5" stroke-linecap="round"/>
+      <circle cy="-60" r="13" fill="#34b870"/>
+    </g>
+
+    <!-- Style Jardin : feuillages -->
+    <linearGradient id="jCiel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2a1e"/><stop offset=".45" stop-color="#143c2b"/><stop offset="1" stop-color="#3d7a5c"/></linearGradient>
+    <g id="feuille"><path d="M0 0C62-40 66-150 0-230-66-150-62-40 0 0z" fill="currentColor"/><path d="M0 0C62-40 66-150 0-230z" fill="#04140d" opacity=".22"/><path d="M0 0V-214M0-40l34-30M0-40l-34-30M0-84l40-34M0-84l-40-34M0-128l34-32M0-128l-34-32M0-168l20-22M0-168l-20-22" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2.5" stroke-linecap="round"/></g>
+    <g id="fronde" fill="currentColor"><path d="M0 0C14-28 14-66 0-95 -14-66 -14-28 0 0z" transform="translate(6 -30) rotate(50)"/><path d="M0 0C14-28 14-66 0-95 -14-66 -14-28 0 0z" transform="translate(6 -30) rotate(-50)"/><path d="M0 0C17-34 17-80 0-114 -17-80 -17-34 0 0z" transform="translate(11 -60) rotate(48)"/><path d="M0 0C17-34 17-80 0-114 -17-80 -17-34 0 0z" transform="translate(11 -60) rotate(-48)"/><path d="M0 0C19-38 19-88 0-126 -19-88 -19-38 0 0z" transform="translate(16 -90) rotate(46)"/><path d="M0 0C19-38 19-88 0-126 -19-88 -19-38 0 0z" transform="translate(16 -90) rotate(-46)"/><path d="M0 0C20-40 20-92 0-132 -20-92 -20-40 0 0z" transform="translate(20 -120) rotate(44)"/><path d="M0 0C20-40 20-92 0-132 -20-92 -20-40 0 0z" transform="translate(20 -120) rotate(-44)"/><path d="M0 0C19-39 19-91 0-130 -19-91 -19-39 0 0z" transform="translate(23 -150) rotate(42)"/><path d="M0 0C19-39 19-91 0-130 -19-91 -19-39 0 0z" transform="translate(23 -150) rotate(-42)"/><path d="M0 0C18-36 18-85 0-121 -18-85 -18-36 0 0z" transform="translate(25 -180) rotate(40)"/><path d="M0 0C18-36 18-85 0-121 -18-85 -18-36 0 0z" transform="translate(25 -180) rotate(-40)"/><path d="M0 0C16-31 16-73 0-105 -16-73 -16-31 0 0z" transform="translate(26 -210) rotate(38)"/><path d="M0 0C16-31 16-73 0-105 -16-73 -16-31 0 0z" transform="translate(26 -210) rotate(-38)"/><path d="M0 0C13-25 13-58 0-83 -13-58 -13-25 0 0z" transform="translate(26 -240) rotate(36)"/><path d="M0 0C13-25 13-58 0-83 -13-58 -13-25 0 0z" transform="translate(26 -240) rotate(-36)"/><path d="M0 0C9-17 9-40 0-57 -9-40 -9-17 0 0z" transform="translate(24 -270) rotate(34)"/><path d="M0 0C9-17 9-40 0-57 -9-40 -9-17 0 0z" transform="translate(24 -270) rotate(-34)"/><path d="M0 0Q30-180 21-300" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M0 0C9-22 9-50 0-72-9-50-9-22 0 0z" transform="translate(21 -294)"/></g>
+  </defs>
+</svg>
+
+<header class="nav">
+  <a class="logo" href="#accueil">Aphtazia</a>
+  <nav aria-label="Menu principal">
+    <a href="#rayons">Nos rayons</a>
+    <a href="#suivi">Conseil et suivi</a>
+    <a href="#commander">Commander</a>
+    <a class="langue" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
+    <a class="btn" href="#contact" data-wa="">Nous écrire</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <div class="txt">
+    <h1>La forme, la ligne et les petits plus du quotidien</h1>
+    <p>Compléments alimentaires, produits minceur, cosmétiques, petit matériel de sport, gadgets beauté ou cuisine et bien plus encore : Aphtazia réunit tout au même endroit, avec des conseils et un suivi selon vos objectifs.</p>
+    <p class="actions"><a class="btn" href="#rayons">Voir les rayons</a><a class="lien" href="#contact" data-wa="">Poser une question</a></p>
+  </div>
+  <svg class="scene s-pop" viewBox="0 0 700 520" role="img" aria-label="Deux tasses d’infusion entourées d’un pot de compléments, d’un kettlebell et d’un mètre ruban">
+    <clipPath id="rond"><circle cx="366" cy="262" r="258"/></clipPath>
+    <image href="images/infusion.webp" x="-30" y="0" width="786" height="524" preserveAspectRatio="xMidYMid slice" clip-path="url(#rond)"/>
+    <use href="#pot" transform="translate(112 520) scale(1.04)"/>
+    <use href="#kettlebell" transform="translate(606 520) scale(1.12)"/>
+    <use href="#haltere" transform="translate(478 520) scale(.62)"/>
+    <use href="#metre" transform="translate(236 520) scale(.9)"/>
+    <use href="#gelule" transform="translate(92 150) rotate(-28) scale(1.3)"/>
+    <use href="#gelule" transform="translate(640 120) rotate(38) scale(1.3)"/>
+  </svg>
+  <div class="scene photo s-affiche"><img src="images/capsules.webp" width="1024" height="678" alt="Capsules dorées en gros plan" loading=lazy style="object-position:40% 40%"></div>
+  <svg class="scene s-jardin" viewBox="0 0 1440 880" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="1440" height="900" fill="url(#jCiel)"/><use href="#fronde" transform="translate(250 640) rotate(-22) scale(1.7)" style="color:#1b4a35"/><use href="#fronde" transform="translate(1190 640) rotate(20) scale(1.7)" style="color:#1b4a35"/><use href="#fronde" transform="translate(90 520) rotate(10) scale(1.4)" style="color:#1b4a35"/><use href="#fronde" transform="translate(1370 500) rotate(-12) scale(1.4)" style="color:#1b4a35"/><use href="#feuille" transform="translate(330 880) rotate(-24) scale(1.75)" style="color:#2c6b4c"/><use href="#feuille" transform="translate(1110 880) rotate(24) scale(1.75)" style="color:#2c6b4c"/><use href="#feuille" transform="translate(200 800) rotate(14) scale(1.7)" style="color:#2c6b4c"/><use href="#feuille" transform="translate(1250 800) rotate(-12) scale(1.7)" style="color:#2c6b4c"/><use href="#fronde" transform="translate(470 890) rotate(-26) scale(0.95)" style="color:#2c6b4c"/><use href="#fronde" transform="translate(970 890) rotate(24) scale(0.95)" style="color:#2c6b4c"/><use href="#feuille" transform="translate(90 900) rotate(-10) scale(1.9)" style="color:#4a9068"/><use href="#feuille" transform="translate(1360 900) rotate(12) scale(1.9)" style="color:#4a9068"/><use href="#feuille" transform="translate(400 900) rotate(-44) scale(1.15)" style="color:#4a9068"/><use href="#feuille" transform="translate(1040 900) rotate(44) scale(1.15)" style="color:#4a9068"/><use href="#feuille" transform="translate(240 900) rotate(8) scale(1.25)" style="color:#4a9068"/><use href="#feuille" transform="translate(1205 900) rotate(-6) scale(1.25)" style="color:#4a9068"/></svg>
+  <div class="arche s-jardin"><img src="images/infusion.webp" width="1024" height="683" alt="Deux tasses d’infusion à la menthe" loading=lazy style="object-position:30% 60%">
+    <svg viewBox="0 0 400 200" aria-hidden="true"><use href="#feuille" transform="translate(44 200) rotate(-34) scale(0.78)" style="color:#2c6b4c"/><use href="#feuille" transform="translate(62 204) rotate(14) scale(0.6)" style="color:#4a9068"/><use href="#feuille" transform="translate(18 204) rotate(-66) scale(0.6)" style="color:#4a9068"/><use href="#feuille" transform="translate(356 200) rotate(34) scale(0.78)" style="color:#2c6b4c"/><use href="#feuille" transform="translate(338 204) rotate(-14) scale(0.6)" style="color:#4a9068"/><use href="#feuille" transform="translate(382 204) rotate(66) scale(0.6)" style="color:#4a9068"/></svg>
+  </div>
+</section>
+
+<section class="etagere">
+  <h2>Cinq rayons, et bien plus encore</h2>
+</section>
+
+<section class="rayons" id="rayons" aria-label="Nos rayons">
+  <article class="gris-clair">
+    <div>
+      <h3>Forme et bien-être</h3>
+      <p>Des compléments alimentaires pour accompagner votre routine de tous les jours.</p>
+      <ul><li>Vitamines et minéraux</li><li>Plantes et extraits naturels</li><li>Gélules, poudres et infusions</li></ul>
+      <a href="#contact" data-wa="Forme et bien-être">Demander ce rayon</a>
+    </div>
+    <div class="photo"><img src="images/gelules.webp" width="1000" height="667" alt="Gélules dorées devant un bocal en verre" style="object-position:68% 50%"></div>
+  </article>
+  <article class="vert">
+    <div>
+      <h3>Minceur</h3>
+      <p>Compléments et produits minceur, à associer à une alimentation équilibrée et à un peu de mouvement.</p>
+      <ul><li>Compléments minceur</li><li>Boissons et préparations</li><li>Soins pour le corps</li></ul>
+      <a href="#contact" data-wa="Minceur">Demander ce rayon</a>
+    </div>
+    <div class="photo"><img src="images/smoothie.webp" width="1000" height="671" alt="Smoothie vert posé sur des feuilles d’épinard" style="object-position:55% 50%"></div>
+  </article>
+  <article class="menthe">
+    <div>
+      <h3>Petit matériel de sport</h3>
+      <p>De quoi bouger chez soi, sans salle et sans y consacrer une pièce entière.</p>
+      <ul><li>Haltères et poids</li><li>Élastiques et cordes à sauter</li><li>Tapis et accessoires</li></ul>
+      <a href="#contact" data-wa="Petit matériel de sport">Demander ce rayon</a>
+    </div>
+    <div class="photo"><img src="images/tapis.webp" width="1000" height="667" alt="Tapis de sport vert à moitié déroulé" style="object-position:66% 50%"></div>
+  </article>
+  <article class="anthracite">
+    <div>
+      <h3>Gadgets beauté et cuisine</h3>
+      <p>Les trouvailles pratiques qu’on adopte vite, pour soi ou pour offrir.</p>
+      <ul><li>Accessoires de beauté</li><li>Ustensiles malins</li><li>Petites idées cadeaux</li></ul>
+      <a href="#contact" data-wa="Gadgets beauté et cuisine">Demander ce rayon</a>
+    </div>
+    <div class="photo"><img src="images/miroir.webp" width="960" height="640" alt="Miroir, pinceaux et roses sur une coiffeuse" style="object-position:82% 50%"></div>
+  </article>
+  <article class="gris large">
+    <div>
+      <h3>Cosmétiques</h3>
+      <p>Des produits pour prendre soin de soi et se faire plaisir, du soin de tous les jours à la touche de maquillage.</p>
+      <ul><li>Soins du visage et du corps</li><li>Produits pour les cheveux</li><li>Maquillage et parfums</li></ul>
+      <a href="#contact" data-wa="Cosmétiques">Demander ce rayon</a>
+    </div>
+    <div class="photo"><img src="images/maquillage.webp" width="960" height="640" alt="Poudrier ouvert et brosse de maquillage" style="object-position:60% 60%"></div>
+  </article>
+</section>
+
+<section class="plus">
+  <div>
+    <h2>Vous cherchez autre chose ?</h2>
+    <p>Nous achetons et revendons toutes sortes de produits. Dites-nous ce qu’il vous faut, et nous verrons si nous pouvons vous le trouver.</p>
+  </div>
+  <a class="btn" href="#contact" data-wa="autre">Demander un produit</a>
+</section>
+
+<section class="suivi" id="suivi">
+  <div>
+    <h2>Des conseils et un suivi selon vos objectifs</h2>
+    <p>On échange sur ce que vous voulez atteindre, on vous conseille, puis on reste à vos côtés pour suivre vos progrès.</p>
+    <a class="btn" href="#contact" data-wa="suivi">Parler de mon objectif</a>
+    <p class="note">Nos conseils ne remplacent pas l’avis d’un médecin ou d’un autre professionnel de santé.</p>
+  </div>
+  <div class="buts">
+    <div class="but">
+      <div class="photo"><img src="images/balance.webp" width="1000" height="665" alt="Balance et mètre ruban"></div>
+      <h3>Poids idéal</h3>
+      <p>On fixe avec vous un objectif réaliste, puis on vous aide à choisir les produits et les habitudes qui vont avec.</p>
+    </div>
+    <div class="but">
+      <div class="photo"><img src="images/tisane.webp" width="1000" height="688" alt="Tasse de tisane et feuilles de menthe"></div>
+      <h3>Bien-être général</h3>
+      <p>Alimentation, mouvement, soins du quotidien : on part de vos habitudes pour vous conseiller ce qui vous convient.</p>
+    </div>
+  </div>
+</section>
+
+<section class="commander" id="commander">
+  <h2>Commander, c’est une simple conversation</h2>
+  <ol>
+    <li><h3>Vous nous écrivez</h3><p>Un message WhatsApp suffit : dites-nous ce que vous cherchez.</p></li>
+    <li><h3>On vous répond</h3><p>Produits disponibles, prix, composition : vous avez tout avant de choisir.</p></li>
+    <li><h3>Vous décidez</h3><p>On convient ensemble du paiement et de la remise de votre commande.</p></li>
+  </ol>
+</section>
+
+<section class="photos" aria-label="En images">
+  <div class="photo"><img src="images/halteres.webp" width="568" height="683" alt="Haltères posés au sol" style="object-position:0% 50%"></div>
+  <div class="photo"><img src="images/bol.webp" width="1000" height="667" alt="Bol vert garni de fruits" style="object-position:82% 50%"></div>
+  <div class="photo"><img src="images/jus.webp" width="1024" height="670" alt="Smoothie vert dans un bocal sur une table blanche" style="object-position:8% 50%"></div>
+  <div class="photo"><img src="images/pinceau.webp" width="960" height="720" alt="Pinceau de maquillage dans un pot" style="object-position:66% 50%"></div>
+</section>
+
+<section class="usage">
+  <h2>À lire avant de prendre un complément</h2>
+  <div>
+    <p>Un complément alimentaire ne remplace pas une alimentation variée et équilibrée, ni un mode de vie sain. Respectez la dose journalière indiquée et gardez les produits hors de portée des enfants.</p>
+    <p>Demandez l’avis de votre médecin ou de votre pharmacien si vous êtes enceinte, si vous allaitez, si vous suivez un traitement ou si vous avez un problème de santé.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div>
+    <h2>Une question, une envie ? <span style="white-space:nowrap">Parlons-en</span> sur WhatsApp</h2>
+    <p id="intro">Dites-nous ce que vous cherchez, on vous répond directement dans la discussion.</p>
+    <a class="btn" id="wa" href="#contact" data-wa="">Écrire sur WhatsApp</a>
+    <ul id="coords"></ul>
+  </div>
+  <img class="deco" src="images/menthe.webp" width="1000" height="662" alt="">
+</section>
+</main>
+
+<footer>
+  <a class="logo" href="#accueil">Aphtazia</a>
+  <p>Forme, minceur, sport, cosmétiques, beauté, cuisine et bien plus encore.</p>
+  <p>© <span id="an">2026</span> Aphtazia</p>
+</footer>
+
+<fieldset class="choix">
+  <legend>Style</legend>
+  <label><input type="radio" name="style" value="pop" checked><span>Pop</span></label>
+  <label><input type="radio" name="style" value="affiche"><span>Affiche</span></label>
+  <label><input type="radio" name="style" value="jardin"><span>Jardin</span></label>
+</fieldset>
+
+<script src="config.js?v=7"></script>
+<script src="script.js?v=7"></script>
+<script src="choix.js?v=7"></script>
+</body>
+</html>
